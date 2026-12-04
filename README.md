@@ -80,6 +80,8 @@ Download directly from **[ict-aide.asf.run](https://ict-aide.asf.run)** or choos
 - **Streamlined Settings Share Card** — Removed the extra share message preview block above the Share button while keeping the `https://ict-aide.asf.run` download link in the share sheet.
 - **Studio Python 3 & HTML5 IDEs** — Segmented **Editor | Split | Terminal/Preview** bar, word wrap enabled by default, direct Split launch from lessons/simulators, and hardened offline Python 3 & HTML5 engines.
 
+[View full release](https://github.com/itspabel/ICT-Assistant/releases/tag/v1.0.7)
+
 ---
 
 ## 📄 License & Copyright
