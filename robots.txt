@@ -1,3 +1,6 @@
+# AI summary of this site: https://ict-aide.asf.run/llms.txt
+
+# All crawlers
 User-agent: *
 Allow: /
 Disallow: /downloads/
