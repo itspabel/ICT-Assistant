@@ -1,0 +1,44 @@
+# ICT Assistant
+
+> ICT Assistant (এইচএসসি আইসিটি সম্পূর্ণ অফলাইন সহায়িকা) is a free, offline-first Android study app for HSC ICT students in Bangladesh, in Bangla and English, built by Tasfiqul Alam Pabel. It covers Chapters 1–6 with built-in labs, code editors and exam practice.
+
+- Latest version: 1.0.7 (version code 107)
+- Platform: Android 7.0 and above (API 24–36)
+- Price: free
+- Internet: not needed after installation
+- License: the app is closed-source and proprietary
+- APK variants: universal (recommended), arm64-v8a (smaller, modern 64-bit devices), armeabi-v7a (older 32-bit devices)
+
+Curriculum, in HSC ICT syllabus order:
+
+1. তথ্য ও যোগাযোগ প্রযুক্তি: বিশ্ব ও বাংলাদেশ প্রেক্ষিত (ICT: global and Bangladesh perspective)
+2. কমিউনিকেশন সিস্টেমস ও নেটওয়ার্কিং (communication systems and networking)
+3. সংখ্যা পদ্ধতি ও ডিজিটাল ডিভাইস (number systems and digital devices)
+4. ওয়েব ডিজাইন পরিচিতি এবং HTML (web design and HTML)
+5. প্রোগ্রামিং ভাষা (programming with Python 3)
+6. ডেটাবেজ ম্যানেজমেন্ট সিস্টেম (database management systems)
+
+Labs and practice:
+
+- Offline Python 3 IDE
+- Python algorithm and dry-run trace simulator
+- HTML, CSS and JavaScript playground with live preview
+- Logic gate simulator (AND, OR, NOT, NAND, NOR, XOR, XNOR)
+- Number system converter with step-by-step solutions
+- Network topology simulator (bus, star, ring, mesh, tree, hybrid)
+- SQL and DBMS practice lab
+- Chapter-wise MCQs, timed model tests, mistake revision and score analytics
+
+## Docs
+
+- [README](https://raw.githubusercontent.com/itspabel/ICT-Assistant/main/README.md): curriculum details, labs, installation and version highlights
+
+## Links
+
+- [Website](https://ict-aide.asf.run/): overview, FAQ and download
+- [Latest release](https://github.com/itspabel/ICT-Assistant/releases/latest): APK downloads and release notes
+- [GitHub repository](https://github.com/itspabel/ICT-Assistant): project page
+
+## Optional
+
+- [Support the developer](https://itspabel.github.io/Donate): donations
